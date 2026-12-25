@@ -21,4 +21,4 @@ The NodeMCU handles Wi-Fi, motors and sensors. It sends text messages over seria
 3. Upload arduino_lcd_pump.ino to the Arduino.
 
 ## Author
-Designed and developed independently by Kavya Shree NJ.
+Designed and developed by Kavya Shree NJ.
